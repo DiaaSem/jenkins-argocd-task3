@@ -2,5 +2,6 @@ controller:
   serviceType: NodePort
   servicePort: 8080
   nodePort: 30080
-  adminUser: "admin"
-  adminPassword: "YourPasswordHere"
+  admin:
+    username: "admin"
+    password: "YourStrongPassword123"
